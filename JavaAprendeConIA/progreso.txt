@@ -1,0 +1,11 @@
+#Progreso de Java Aprende con IA
+#Mon Dec 14 21:38:15 MST 2026
+correctas=2
+ejercicios=3
+intentos0=1
+intentos1=1
+intentos2=1
+puntos=20
+tema0=true
+tema1=false
+tema2=true
