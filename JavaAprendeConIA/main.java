@@ -15,9 +15,9 @@ public class Main {
 
         int opcion;
 
-        System.out.println("======================================");
-        System.out.println("          JAVA APRENDE CON IA");
-        System.out.println("======================================");
+        System.out.println("================================");
+        System.out.println("       JAVA APRENDE CON IA");
+        System.out.println("================================");
         System.out.println("Bienvenido a tu plataforma de aprendizaje.");
 
         do {
@@ -57,15 +57,15 @@ public class Main {
     // MENU PRINCIPAL
     public static void mostrarMenu() {
 
-        System.out.println("\n======================================");
-        System.out.println("             MENU PRINCIPAL");
-        System.out.println("======================================");
+        System.out.println("\n================================");
+        System.out.println("          MENU PRINCIPAL");
+        System.out.println("================================");
         System.out.println("1. Variables y tipos de datos");
         System.out.println("2. Condicionales");
         System.out.println("3. Ciclos");
         System.out.println("4. Ver mi progreso");
         System.out.println("5. Salir");
-        System.out.println("======================================");
+        System.out.println("================================");
     }
 
     // VALIDACION DE ENTRADAS
@@ -93,7 +93,7 @@ public class Main {
                 }
 
             } catch (NumberFormatException e) {
-                System.out.println("Entrada invalida. Debes escribir un numero.");
+                System.out.println("Entrada invalida. Escribe un numero.");
             }
         }
     }
@@ -101,15 +101,15 @@ public class Main {
     // LECCION 1: VARIABLES Y TIPOS DE DATOS
     public static void leccionVariables() {
 
-        System.out.println("\n======================================");
+        System.out.println("\n================================");
         System.out.println("       LECCION 1: VARIABLES");
-        System.out.println("======================================");
+        System.out.println("================================");
 
-        System.out.println("\nEXPLICACION:");
+        System.out.println("\n¿Que es una variable?");
         System.out.println("Una variable es un espacio de memoria");
-        System.out.println("que permite almacenar informacion.");
+        System.out.println("donde podemos almacenar informacion.");
 
-        System.out.println("\nTIPOS DE DATOS EN JAVA:");
+        System.out.println("\nTIPOS DE DATOS:");
         System.out.println("int: almacena numeros enteros.");
         System.out.println("double: almacena numeros decimales.");
         System.out.println("char: almacena un caracter.");
@@ -117,16 +117,13 @@ public class Main {
         System.out.println("String: almacena texto.");
 
         System.out.println("\nEJEMPLO DE CODIGO:");
-        System.out.println("--------------------------------------");
         System.out.println("int edad = 15;");
         System.out.println("double altura = 1.70;");
         System.out.println("char inicial = 'A';");
         System.out.println("boolean estudiante = true;");
         System.out.println("String nombre = \"Ana\";");
-        System.out.println("--------------------------------------");
 
-        System.out.println("\nPRACTICA:");
-        System.out.println("Observa el siguiente codigo:");
+        System.out.println("\nPRACTICA 1");
         System.out.println("int edad = 15;");
         System.out.println("System.out.println(edad + 5);");
 
@@ -141,49 +138,63 @@ public class Main {
         temasCompletados[0] = true;
 
         if (respuesta == 2) {
+
             puntos += 10;
             respuestasCorrectas++;
 
             System.out.println("\n¡Correcto! Ganaste 10 puntos.");
-            System.out.println("15 + 5 = 20.");
-            System.out.println("La variable edad contiene el valor 15.");
+            System.out.println("Java suma 15 + 5 y muestra 20.");
 
         } else {
+
             System.out.println("\nRespuesta incorrecta.");
-            System.out.println("La respuesta correcta es 20.");
-            System.out.println("Java suma el valor de edad (15) mas 5.");
+            System.out.println("La respuesta correcta era la opcion 2.");
+            System.out.println("15 + 5 = 20.");
         }
+
+        regresarMenu();
     }
 
     // LECCION 2: CONDICIONALES
     public static void leccionCondicionales() {
 
-        System.out.println("\n======================================");
-        System.out.println("       LECCION 2: CONDICIONALES");
-        System.out.println("======================================");
+        System.out.println("\n================================");
+        System.out.println("     LECCION 2: CONDICIONALES");
+        System.out.println("================================");
 
-        System.out.println("\nEXPLICACION:");
-        System.out.println("Los condicionales permiten tomar decisiones");
-        System.out.println("en un programa dependiendo de una condicion.");
+        System.out.println("\n¿Que son los condicionales?");
+        System.out.println("Son instrucciones que permiten tomar");
+        System.out.println("decisiones dependiendo de una condicion.");
 
-        System.out.println("\nESTRUCTURAS PRINCIPALES:");
-        System.out.println("if: ejecuta codigo si una condicion es verdadera.");
-        System.out.println("else: ejecuta codigo si la condicion es falsa.");
-        System.out.println("else if: permite evaluar otra condicion.");
+        System.out.println("\nTIPOS DE CONDICIONALES:");
+
+        System.out.println("\n1. IF");
+        System.out.println("Ejecuta codigo cuando una condicion es verdadera.");
+
+        System.out.println("\n2. ELSE IF");
+        System.out.println("Permite comprobar otra condicion.");
+
+        System.out.println("\n3. ELSE");
+        System.out.println("Se ejecuta cuando las condiciones anteriores");
+        System.out.println("no se cumplen.");
 
         System.out.println("\nEJEMPLO DE CODIGO:");
-        System.out.println("--------------------------------------");
         System.out.println("int edad = 18;");
-        System.out.println("");
         System.out.println("if (edad >= 18) {");
-        System.out.println("    System.out.println(\"Eres mayor de edad\");");
+        System.out.println("    System.out.println(\"Mayor de edad\");");
         System.out.println("} else {");
-        System.out.println("    System.out.println(\"Eres menor de edad\");");
+        System.out.println("    System.out.println(\"Menor de edad\");");
         System.out.println("}");
-        System.out.println("--------------------------------------");
 
-        System.out.println("\nPRACTICA:");
-        System.out.println("Analiza este codigo:");
+        System.out.println("\n¿COMO FUNCIONA?");
+        System.out.println("Java comprueba si edad es mayor o igual a 18.");
+        System.out.println("Si es verdadero, ejecuta el primer bloque.");
+        System.out.println("Si es falso, ejecuta el bloque else.");
+
+        System.out.println("\n================================");
+        System.out.println("          PRACTICA 2");
+        System.out.println("================================");
+
         System.out.println("int edad = 16;");
         System.out.println("if (edad >= 18) {");
         System.out.println("    System.out.println(\"Adulto\");");
@@ -191,7 +202,7 @@ public class Main {
         System.out.println("    System.out.println(\"Menor\");");
         System.out.println("}");
 
-        System.out.println("\n¿Que mostrara el programa?");
+        System.out.println("\n¿Que mensaje aparecera?");
         System.out.println("1. Adulto");
         System.out.println("2. Menor");
         System.out.println("3. Ninguno");
@@ -202,55 +213,71 @@ public class Main {
         temasCompletados[1] = true;
 
         if (respuesta == 2) {
+
             puntos += 10;
             respuestasCorrectas++;
 
-            System.out.println("\n¡Excelente! Ganaste 10 puntos.");
-            System.out.println("La edad es 16 y no cumple la condicion");
-            System.out.println("edad >= 18. Por eso se ejecuta else.");
+            System.out.println("\n¡Correcto! Ganaste 10 puntos.");
+            System.out.println("16 no cumple la condicion edad >= 18.");
+            System.out.println("Por eso se ejecuta el bloque else.");
 
         } else {
+
             System.out.println("\nRespuesta incorrecta.");
-            System.out.println("La respuesta correcta es Menor.");
-            System.out.println("Como 16 es menor que 18, se ejecuta else.");
+            System.out.println("La respuesta correcta era la opcion 2.");
+            System.out.println("Porque 16 es menor que 18.");
         }
+
+        regresarMenu();
     }
 
     // LECCION 3: CICLOS
     public static void leccionCiclos() {
 
-        System.out.println("\n======================================");
-        System.out.println("           LECCION 3: CICLOS");
-        System.out.println("======================================");
+        System.out.println("\n================================");
+        System.out.println("          LECCION 3: CICLOS");
+        System.out.println("================================");
 
-        System.out.println("\nEXPLICACION:");
-        System.out.println("Los ciclos permiten repetir instrucciones");
-        System.out.println("varias veces sin escribirlas nuevamente.");
+        System.out.println("\n¿Que son los ciclos?");
+        System.out.println("Son estructuras que permiten repetir");
+        System.out.println("instrucciones varias veces.");
 
         System.out.println("\nTIPOS DE CICLOS:");
-        System.out.println("for: repite instrucciones un numero determinado de veces.");
-        System.out.println("while: repite mientras una condicion sea verdadera.");
-        System.out.println("do-while: ejecuta al menos una vez y despues verifica.");
+
+        System.out.println("\n1. FOR");
+        System.out.println("Se utiliza cuando conocemos cuantas veces");
+        System.out.println("queremos repetir una instruccion.");
+
+        System.out.println("\n2. WHILE");
+        System.out.println("Repite instrucciones mientras una condicion");
+        System.out.println("sea verdadera.");
+
+        System.out.println("\n3. DO-WHILE");
+        System.out.println("Ejecuta las instrucciones al menos una vez");
+        System.out.println("y despues comprueba la condicion.");
 
         System.out.println("\nEJEMPLO DE CODIGO:");
-        System.out.println("--------------------------------------");
-        System.out.println("for (int i = 1; i <= 3; i++) {");
-        System.out.println("    System.out.println(i);");
-        System.out.println("}");
-        System.out.println("--------------------------------------");
-
-        System.out.println("\nExplicacion:");
-        System.out.println("El ciclo comienza en 1.");
-        System.out.println("Se repite mientras i sea menor o igual a 3.");
-        System.out.println("En cada repeticion, i aumenta una unidad.");
-
-        System.out.println("\nPRACTICA:");
-        System.out.println("¿Que numeros mostrara el siguiente ciclo?");
         System.out.println("for (int i = 1; i <= 3; i++) {");
         System.out.println("    System.out.println(i);");
         System.out.println("}");
 
-        System.out.println("\nSelecciona la respuesta:");
+        System.out.println("\n¿COMO FUNCIONA?");
+        System.out.println("1. La variable i comienza en 1.");
+        System.out.println("2. Comprueba si i <= 3.");
+        System.out.println("3. Imprime el valor de i.");
+        System.out.println("4. Aumenta i en uno.");
+        System.out.println("5. Se detiene cuando la condicion es falsa.");
+
+        System.out.println("\n================================");
+        System.out.println("           PRACTICA 3");
+        System.out.println("================================");
+
+        System.out.println("Observa este codigo:");
+        System.out.println("for (int i = 1; i <= 3; i++) {");
+        System.out.println("    System.out.println(i);");
+        System.out.println("}");
+
+        System.out.println("\n¿Que numeros apareceran en pantalla?");
         System.out.println("1. 1, 2, 3");
         System.out.println("2. 1, 2, 3, 4");
         System.out.println("3. 3, 2, 1");
@@ -261,27 +288,30 @@ public class Main {
         temasCompletados[2] = true;
 
         if (respuesta == 1) {
+
             puntos += 10;
             respuestasCorrectas++;
 
-            System.out.println("\n¡Muy bien! Ganaste 10 puntos.");
-            System.out.println("El ciclo muestra 1, 2 y 3.");
-            System.out.println("Cuando i llega a 4, la condicion es falsa.");
+            System.out.println("\n¡Correcto! Ganaste 10 puntos.");
+            System.out.println("El ciclo imprime 1, 2 y 3.");
+            System.out.println("Cuando i vale 4, la condicion es falsa.");
 
         } else {
+
             System.out.println("\nRespuesta incorrecta.");
-            System.out.println("La respuesta correcta es 1, 2, 3.");
-            System.out.println("El ciclo se detiene cuando i deja de ser");
-            System.out.println("menor o igual a 3.");
+            System.out.println("La respuesta correcta era la opcion 1.");
+            System.out.println("El ciclo imprime 1, 2 y 3.");
         }
+
+        regresarMenu();
     }
 
-    // CONSULTA DEL PROGRESO
+    // MOSTRAR EL PROGRESO DEL ESTUDIANTE
     public static void mostrarProgreso() {
 
-        System.out.println("\n======================================");
-        System.out.println("             MI PROGRESO");
-        System.out.println("======================================");
+        System.out.println("\n================================");
+        System.out.println("           MI PROGRESO");
+        System.out.println("================================");
 
         System.out.println("Puntos obtenidos: " + puntos);
         System.out.println("Ejercicios respondidos: " + ejerciciosCompletados);
@@ -294,36 +324,30 @@ public class Main {
             System.out.print((i + 1) + ". ");
 
             if (temasCompletados[i]) {
-                System.out.println("Completada - " + obtenerNombreTema(i));
+                System.out.println("Completada");
             } else {
-                System.out.println("Pendiente - " + obtenerNombreTema(i));
+                System.out.println("Pendiente");
             }
         }
 
-        System.out.println("\n======================================");
-
-        if (ejerciciosCompletados == 0) {
-            System.out.println("Todavia no has realizado ejercicios.");
-        } else if (ejerciciosCompletados == 3
+        if (ejerciciosCompletados == 3
                 && respuestasCorrectas == 3) {
-            System.out.println("¡Felicidades! Completaste todas las lecciones.");
+
+            System.out.println("\n¡Felicidades!");
+            System.out.println("Completaste todas las lecciones correctamente.");
+
         } else {
-            System.out.println("Sigue practicando para mejorar tu resultado.");
+
+            System.out.println("\nSigue practicando para mejorar tu resultado.");
         }
+
+        regresarMenu();
     }
 
-    // OBTIENE EL NOMBRE DE CADA TEMA
-    public static String obtenerNombreTema(int indice) {
+    // REGRESAR AL MENU
+    public static void regresarMenu() {
 
-        switch (indice) {
-            case 0:
-                return "Variables y tipos de datos";
-            case 1:
-                return "Condicionales";
-            case 2:
-                return "Ciclos";
-            default:
-                return "Tema desconocido";
-        }
+        System.out.println("\nPresiona Enter para regresar al menu.");
+        teclado.nextLine();
     }
 }
