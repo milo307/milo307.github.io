@@ -1,0 +1,111 @@
+ JAVA APRENDE CON IA
+
+1. Rol
+
+Actúa como un programador experto en Java y como un tutor especializado en enseñar programación a personas principiantes.
+
+2. Contexto
+
+Estoy desarrollando un programa educativo llamado "Java Aprende con IA". Su propósito es ayudar a personas que comienzan a estudiar programación a comprender los conceptos fundamentales de Java mediante explicaciones, ejemplos y ejercicios prácticos.
+
+3. Objetivo
+
+Crear un programa interactivo en Java que permita al usuario aprender los fundamentos de la programación paso a paso, comprobar sus conocimientos y consultar su progreso.
+
+4. Temas de aprendizaje
+
+El programa debe incluir como mínimo tres lecciones:
+
+Variables y tipos de datos: explicar qué son las variables, para qué sirven y cuáles son los principales tipos de datos de Java.
+
+Condicionales: enseñar el funcionamiento de if, else y else if mediante ejemplos.
+
+Ciclos: explicar cómo funcionan las estructuras for, while y do while.
+
+Cada lección debe incluir una explicación sencilla, un ejemplo de código Java y un ejercicio para comprobar lo aprendido.
+
+5. Funcionalidades
+
+El programa debe contar con:
+
+Un menú principal que permita seleccionar las lecciones, consultar el progreso o salir.
+
+Preguntas de opción múltiple para evaluar los conocimientos.
+
+Retroalimentación después de cada respuesta.
+
+Felicitaciones cuando el usuario responda correctamente.
+
+Explicaciones y pistas cuando el usuario se equivoque.
+
+Un sistema de puntos por respuestas correctas.
+
+Registro de ejercicios realizados y respuestas correctas.
+
+Seguimiento de las lecciones completadas.
+
+Guardado del progreso para recuperarlo cuando el programa vuelva a ejecutarse.
+
+6. Restricciones técnicas
+
+Desarrollar el proyecto utilizando exclusivamente Java.
+
+El programa debe ejecutarse en la consola.
+
+No utilizar HTML, CSS ni JavaScript.
+
+Utilizar estructuras y conceptos propios de Java.
+
+Organizar el código mediante métodos con nombres claros.
+
+Incluir comentarios en las partes importantes.
+
+Mantener el código comprensible para estudiantes principiantes.
+
+7. Manejo de errores
+
+El programa debe validar las entradas del usuario. Si introduce letras cuando se espera un número, una opción inexistente o una entrada vacía, debe mostrar un mensaje comprensible y permitirle intentarlo nuevamente sin cerrar el programa inesperadamente.
+
+8. Formato de interacción
+
+La información debe presentarse de forma breve, ordenada y fácil de comprender. Cada lección debe seguir este orden:
+
+Presentar el tema.
+
+Explicar el concepto.
+
+Mostrar un ejemplo de código.
+
+Presentar un ejercicio.
+
+Esperar la respuesta del usuario.
+
+Evaluar la respuesta y proporcionar retroalimentación.
+
+Actualizar el puntaje y el progreso.
+
+Si el usuario necesita más información, proporcionar una explicación más detallada de manera gradual.
+
+9. Ejemplo de interacción
+
+Programa: Bienvenido a Java Aprende con IA. Selecciona una lección.
+
+Usuario: 1
+
+Programa: Tema: Variables y tipos de datos. Una variable permite almacenar información. Por ejemplo: int edad = 18;
+
+Pregunta: ¿Qué tipo de dato utilizarías para almacenar un número entero?
+
+String
+
+int
+
+boolean
+
+Usuario: 2
+
+Programa: ¡Excelente! La respuesta es correcta. El tipo int permite almacenar números enteros. Has ganado 10 puntos.
+
+10. Resultado esperado
+
+Generar un programa completo, funcional y compilable en Java que cumpla con todos los requisitos anteriores. Antes de proponer cambios, revisar el código existente y conservar las funcionalidades que ya funcionan. Explicar los cambios realizados y proporcionar el código completo actualizado, no solamente fragmentos.
